@@ -1,51 +1,22 @@
-/* 
-    Step 1 : Understand the problem statement
-    Step 2 : Write the Algorithm
-    Step 3 : Decide the programing language
-    Step 4 : Write the program
-    Step 5 : Test the program
+#include<stdio.h>
+#include<stdlib.h>
 
-*/
 
-//////////////////////////////////////////////////////////////////////////////
-//
-//  Step 1 : Understand the Problem statement
-//           User is going to enter any 2 integers
-//           And we have to perform addition
-//////////////////////////////////////////////////////////////////////////////
-
-//////////////////////////////////////////////////////////////////////////////
-//
-//  Step 2 : Write the Algorithm
-/* 
-    Accept first number as No1
-    Accept first number as No2
-    create the variable as Ans to store the result
-    Perform the addition and store it into Ans
-    Display the result from Ans
-
-*/
-//
-//////////////////////////////////////////////////////////////////////////////
-
-//////////////////////////////////////////////////////////////////////////////
-//
-//  Step 3 : Decide the programing language
-//  We select the C programing    
-//////////////////////////////////////////////////////////////////////////////
-
-//////////////////////////////////////////////////////////////////////////////
-//
-//  Step 4 : Write the program
-//
-//////////////////////////////////////////////////////////////////////////////
-
-#include <stdio.h>
+void Display(int iNo)
+{
+    int iCnt = 0;
+    for(iCnt = 1; iCnt <= iNo; iCnt++)
+    {
+        printf("Piyush Khairnar Sir..\n");
+    }
+}
 int main()
 {
-    int i = 10, j = 11, k = 0;
+    int iValue = 0;
+    printf("Enter the frequency: \n");
+    scanf("%d",&iValue);
 
-    k = i + j; //Business Logic
-    printf("%d \n",k);
-    return 0;  //indicates a succsess
+    Display(iValue);
+
+    return EXIT_SUCCESS;
 }

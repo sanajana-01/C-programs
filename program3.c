@@ -1,53 +1,33 @@
-/* 
-    Step 1 : Understand the problem statement
-    Step 2 : Write the Algorithm
-    Step 3 : Decide the programing language
-    Step 4 : Write the program
-    Step 5 : Test the program
+#include<stdio.h>
+#include<stdlib.h>
 
-*/
 
-//////////////////////////////////////////////////////////////////////////////
-//
-//  Step 1 : Understand the Problem statement
-//           User is going to enter any 2 integers
-//           And we have to perform addition
-//////////////////////////////////////////////////////////////////////////////
-
-//////////////////////////////////////////////////////////////////////////////
-//
-//  Step 2 : Write the Algorithm
-/* 
-    Accept first number as No1
-    Accept first number as No2
-    create the variable as Ans to store the result
-    Perform the addition and store it into Ans
-    Display the result from Ans
-
-*/
-//
-//////////////////////////////////////////////////////////////////////////////
-
-//////////////////////////////////////////////////////////////////////////////
-//
-//  Step 3 : Decide the programing language
-//  We select the C programing    
-//////////////////////////////////////////////////////////////////////////////
-
-//////////////////////////////////////////////////////////////////////////////
-//
-//  Step 4 : Write the program
-//
-//////////////////////////////////////////////////////////////////////////////
-
-#include <stdio.h>
+bool Divisible(int iNo)
+{
+    if((iNo % 5) == 0)
+    {
+        return true;
+    }
+    return false;
+}
 int main()
 {
-    int iValue1 = 10, iValue2 = 11, iResult = 0;
+    int iValue = 0;
+    bool bRet = false;
 
-    iResult = iValue1 + iValue2;          //Business Logic
+    printf("Enter the Number: \n");
+    scanf("%d",&iValue);
 
-    printf("%d \n",iResult);
-    
-    return 0;                             //indicates a succsess
+    bRet = Divisible(iValue);
+
+    if(bRet == true)
+    {
+        printf ("%d is divisible by 5 ",iValue);
+    }
+    else
+    {
+        printf ("%d is not divisible by 5 ",iValue);
+    }
+
+    return EXIT_SUCCESS;
 }
